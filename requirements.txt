@@ -1,0 +1,9 @@
+# Python 依赖
+
+PaddlePaddle>=3.0.0
+paddleocr>=3.0.0
+opencv-python-headless>=4.5
+Pillow>=9.0
+fonttools>=4.38
+numpy>=1.21
+reportlab>=3.6
